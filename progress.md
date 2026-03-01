@@ -7,9 +7,9 @@
 | 01 | Simple Chatbot | DONE | DONE | py_compile OK |
 | 02 | Tool-Calling Agent | DONE | DONE | py_compile OK |
 | 03 | RAG Agent | DONE | DONE | py_compile OK |
-| 04 | Web Browsing Agent | DONE | - | py_compile OK |
-| 05 | Code Generation Agent | - | - | - |
-| 06 | Memory Agent | - | - | - |
+| 04 | Web Browsing Agent | DONE | DONE | py_compile OK |
+| 05 | Code Generation Agent | DONE | - | py_compile OK |
+| 06 | Memory Agent | DONE | - | py_compile OK |
 | 07 | MCP Agent | - | - | - |
 | 08 | Multi-Agent System | - | - | - |
 | 09 | Voice Agent | - | - | - |
@@ -37,5 +37,12 @@
 - codex5: 03-rag-agent/main.py (169 lines) + requirements.txt
 - codex6: 04-web-browsing-agent/main.py (182 lines) + requirements.txt
 - gemini3: 03-rag-agent/README.md (with Mermaid diagram)
+- Verification: all py_compile passed, all under 200 lines
+- Status: SUCCESS
+
+### Iteration 4 (Phase 2) - 2026-03-01
+- codex7: 05-code-generation-agent/main.py (133) + sandbox.py (52) + requirements.txt
+- codex8: 06-memory-agent/main.py (157) + memory.py (62) + requirements.txt
+- gemini4: 04-web-browsing-agent/README.md
 - Verification: all py_compile passed, all under 200 lines
 - Status: SUCCESS
