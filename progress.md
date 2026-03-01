@@ -10,8 +10,8 @@
 | 04 | Web Browsing Agent | DONE | DONE | py_compile OK |
 | 05 | Code Generation Agent | DONE | DONE | py_compile OK |
 | 06 | Memory Agent | DONE | DONE | py_compile OK |
-| 07 | MCP Agent | - | - | - |
-| 08 | Multi-Agent System | - | - | - |
+| 07 | MCP Agent | DONE | DONE | py_compile OK |
+| 08 | Multi-Agent System | DONE | - | py_compile OK |
 | 09 | Voice Agent | - | - | - |
 | 10 | Autonomous Agent | - | - | - |
 | 11 | Skill-Based Agent | - | - | - |
@@ -52,4 +52,11 @@
 - codex10: 06-memory-agent/README.md
 - gemini5: LICENSE (MIT)
 - Phase 2 COMPLETE (projects 01-06 all done with READMEs)
+- Status: SUCCESS
+
+### Iteration 6 (Phase 3) - 2026-03-01
+- codex11: 07-mcp-agent/main.py (116) + mcp_server.py (80) + mcp_client.py (61) + requirements.txt
+- codex12: 08-multi-agent-system/main.py (97) + orchestrator.py (135) + requirements.txt
+- gemini6: 07-mcp-agent/README.md
+- Verification: all py_compile passed, all under 200 lines
 - Status: SUCCESS
