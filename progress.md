@@ -1,6 +1,6 @@
 # Progress Tracker
 
-## Status: Phase 1 In Progress
+## Status: Phase 2 In Progress (6/12 projects done)
 
 | # | Project | Code | README | Verified |
 |---|---------|------|--------|----------|
@@ -8,8 +8,8 @@
 | 02 | Tool-Calling Agent | DONE | DONE | py_compile OK |
 | 03 | RAG Agent | DONE | DONE | py_compile OK |
 | 04 | Web Browsing Agent | DONE | DONE | py_compile OK |
-| 05 | Code Generation Agent | DONE | - | py_compile OK |
-| 06 | Memory Agent | DONE | - | py_compile OK |
+| 05 | Code Generation Agent | DONE | DONE | py_compile OK |
+| 06 | Memory Agent | DONE | DONE | py_compile OK |
 | 07 | MCP Agent | - | - | - |
 | 08 | Multi-Agent System | - | - | - |
 | 09 | Voice Agent | - | - | - |
@@ -45,4 +45,11 @@
 - codex8: 06-memory-agent/main.py (157) + memory.py (62) + requirements.txt
 - gemini4: 04-web-browsing-agent/README.md
 - Verification: all py_compile passed, all under 200 lines
+- Status: SUCCESS
+
+### Iteration 5 (Phase 2) - 2026-03-01
+- codex9: 05-code-generation-agent/README.md
+- codex10: 06-memory-agent/README.md
+- gemini5: LICENSE (MIT)
+- Phase 2 COMPLETE (projects 01-06 all done with READMEs)
 - Status: SUCCESS
