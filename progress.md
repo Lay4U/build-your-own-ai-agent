@@ -4,8 +4,8 @@
 
 | # | Project | Code | README | Verified |
 |---|---------|------|--------|----------|
-| 01 | Simple Chatbot | DONE | - | py_compile OK |
-| 02 | Tool-Calling Agent | DONE | - | py_compile OK |
+| 01 | Simple Chatbot | DONE | DONE | py_compile OK |
+| 02 | Tool-Calling Agent | DONE | DONE | py_compile OK |
 | 03 | RAG Agent | - | - | - |
 | 04 | Web Browsing Agent | - | - | - |
 | 05 | Code Generation Agent | - | - | - |
@@ -25,3 +25,10 @@
 - gemini: README.md (main, English)
 - Verification: all py_compile passed, all under 200 lines
 - Status: SUCCESS
+
+### Iteration 2 (Phase 1) - 2026-03-01
+- codex3: 01-simple-chatbot/README.md (project docs with Mermaid diagram)
+- codex4: 02-tool-calling-agent/README.md (project docs with Mermaid diagram)
+- gemini: README.ko.md (Korean translation of main README)
+- Status: SUCCESS
+- Phase 1 COMPLETE
